@@ -409,7 +409,7 @@ const WHATSAPP_NUMBER = "522284145203";
       el.style.setProperty("--newIn", newIn.toFixed(4));
       el.style.setProperty("--ring", p.toFixed(4));
       el.style.setProperty("--roff", (100 * (1 - p)).toFixed(2));
-      if (rlMin) rlMin.textContent = String(Math.round(p * 60)).padStart(2, "0");
+      if (rlMin) rlMin.textContent = String(Math.round(p * 100)).padStart(2, "0");
       let a = 0; stepTh.forEach((t, i) => { if (p >= t) a = i; });
       if (a !== rlActive) {
         rlActive = a;
