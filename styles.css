@@ -617,7 +617,7 @@ html:not(.js) .faq[open] .ans,html.js .faq.is-open .ans{grid-template-rows:1fr}
 .ft-col a:not(.btn){width:max-content;border-bottom:1px solid transparent;transition:border-color .3s}
 .ft-col a:not(.btn):hover{border-color:var(--or)}
 .ft-col .btn{width:max-content;margin-top:.5rem}
-.ft-word{margin:3rem 0 1rem;font:800 6.7vw/.95 var(--f-d);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px rgba(143,182,255,.5);background:var(--grad) no-repeat 0 0;background-size:calc(var(--fp,1)*100%) 100%;-webkit-background-clip:text;background-clip:text;white-space:nowrap}
+.ft-word{margin:3rem 0 1rem;font:800 9.2vw/.95 var(--f-d);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px rgba(143,182,255,.5);background:var(--grad) no-repeat 0 0;background-size:calc(var(--fp,1)*100%) 100%;-webkit-background-clip:text;background-clip:text;white-space:nowrap}
 .ft-word span{display:block}
 .ft-bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--on-d-s);font-size:.9rem;border-top:1px solid rgba(255,255,255,.1);padding-top:1.4rem}
 .to-top{width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(255,255,255,.3);display:grid;place-items:center;color:#fff;transition:background .3s,transform .3s var(--ease);flex:none}
@@ -720,14 +720,14 @@ html:not(.js) .faq[open] .ans,html.js .faq.is-open .ans{grid-template-rows:1fr}
   .faq-head{grid-column:1/5;position:sticky;top:110px;align-self:start}
   .faq-list{grid-column:5/13}
   .ub-grid{grid-template-columns:repeat(12,1fr);gap:1.5rem}
-  .ub-card{grid-column:1/6}
+  .ub-card{grid-column:4/10}
   .map{grid-column:6/13;min-height:520px}
   .ct-grid{grid-template-columns:repeat(12,1fr);gap:3rem}
   .ct-copy{grid-column:1/6}
   .ct-form{grid-column:6/13}
   .ghost-phone{right:4%}
   .wa-float{right:28px;bottom:28px}
-  .ft-word{font-size:6.8vw}
+  .ft-word{font-size:9.4vw}
 }
 @media (min-width:900px) and (prefers-reduced-motion:no-preference){
   html.js .scene--gamer{height:260vh}
